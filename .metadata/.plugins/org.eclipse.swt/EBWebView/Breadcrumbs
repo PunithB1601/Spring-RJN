@@ -1,48 +1,42 @@
-72:07:10 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
-72:07:10 Tab100 RenderProcessGone
-72:07:10 Microsoft.UnloadController.ClearUnloadState
-72:07:10 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
-72:07:10 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
-72:07:10 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
-72:07:10 Microsoft.UnloadController.ClearUnloadState
-72:07:10 Browser100 Close Tab100 at 0
-72:07:10 Microsoft.Shutdown.OnWindowClosing
-72:07:10 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
-72:07:10 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-72:07:10 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
-72:07:10 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
-72:07:10 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
-72:07:10 Widget Closed: WebView2MinimalFrame
-72:07:10 Microsoft.UnloadController.TabStripEmpty
-72:07:10 Widget Closed: WebView2MinimalFrame
-72:07:10 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-72:07:10 Microsoft.Shutdown.OnWindowClosing
-72:07:10 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
-72:07:10 Microsoft.Browser_Removed
-72:07:10 Widget Closed: WebView2MinimalFrame
-72:07:11 Microsoft.BrowserList.AddBrowser
-72:07:11 Browser102 Insert active Tab102 at 0
-72:07:11 Tab102 StartNav673 #auto_toplevel
-72:07:11 Tab102 StartNav674 #typed
-72:07:11 Tab102 FinishNav673
-72:07:11 Tab102 PageLoad
-72:07:11 Tab102 FinishNav674
-72:07:11 Tab102 PageLoad
-72:07:11 Tab102 StartNav675 #typed
-72:07:11 Tab102 FinishNav675
-72:07:11 Tab102 PageLoad
-72:07:13 Tab102 StartNav676 #typed
-72:07:13 Tab102 FinishNav676
-72:07:13 Tab102 PageLoad
-72:07:15 Tab102 StartNav677 #typed
-72:07:15 Tab102 FinishNav677
-72:07:15 Tab102 PageLoad
-72:07:35 Tab102 StartNav678 #typed
-72:07:35 Tab102 FinishNav678
-72:07:35 Tab102 PageLoad
-72:07:37 Tab102 StartNav679 #typed
-72:07:37 Tab102 FinishNav679
-72:07:37 Tab102 PageLoad
-72:07:53 Tab102 StartNav680 #typed
-72:07:53 Tab102 FinishNav680
-72:07:53 Tab102 PageLoad
+238:59:20 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+238:59:20 Microsoft.Shutdown.TabStripModel.CloseTabs
+238:59:20 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+238:59:20 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+238:59:20 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+238:59:20 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+238:59:20 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+238:59:20 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+238:59:20 Tab110 FinishNav812 ERR_ABORTED
+238:59:20 Tab110 RenderProcessGone
+238:59:20 Microsoft.UnloadController.ClearUnloadState
+238:59:20 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+238:59:20 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+238:59:20 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+238:59:20 Microsoft.UnloadController.ClearUnloadState
+238:59:20 Browser110 Close Tab110 at 0
+238:59:20 Microsoft.Shutdown.OnWindowClosing
+238:59:20 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+238:59:20 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+238:59:20 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+238:59:20 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+238:59:20 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+238:59:20 Widget Closed: WebView2MinimalFrame
+238:59:20 Microsoft.UnloadController.TabStripEmpty
+238:59:20 Widget Closed: WebView2MinimalFrame
+238:59:20 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+238:59:20 Microsoft.Shutdown.OnWindowClosing
+238:59:20 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+238:59:20 Microsoft.Browser_Removed
+238:59:20 Widget Closed: WebView2MinimalFrame
+238:59:46 Tab104 StartNav813 #typed
+238:59:46 Tab104 FinishNav813 ERR_FILE_NOT_FOUND
+238:59:46 Tab104 PageLoad
+238:59:53 Tab104 StartNav814 #typed
+238:59:53 Tab104 FinishNav814 ERR_FILE_NOT_FOUND
+238:59:53 Tab104 PageLoad
+238:59:56 Tab104 StartNav815 #typed
+238:59:56 Tab104 FinishNav815 ERR_FILE_NOT_FOUND
+238:59:56 Tab104 PageLoad
+238:59:58 Tab104 StartNav816 #typed
+238:59:58 Tab104 FinishNav816 ERR_FILE_NOT_FOUND
+238:59:58 Tab104 PageLoad

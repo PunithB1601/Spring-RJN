@@ -61,9 +61,7 @@ public class Application {
 		
 		**/
 		
-		
-		
-		
+		srepo.getStudentsByName("Sahana").forEach(System.out::println);
 		
 		
 		

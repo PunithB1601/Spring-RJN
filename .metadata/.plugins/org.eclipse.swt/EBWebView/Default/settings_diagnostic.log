@@ -733,3 +733,9 @@
 {"logTime": "1209/102825", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
 {"logTime": "1209/103825", "level": "INFO", "message": "Preference changed: name=edge_rewards.refresh_status_muted_until, new_value=\"13441891105482350\", source=unknown"}
 {"logTime": "1209/103835", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1210/043929", "level": "INFO", "message": "Preference changed: name=account_tracker_service_last_update, new_value=\"13441351169368234\", source=unknown"}
+{"logTime": "1210/043929", "level": "INFO", "message": "Preference changed: name=muid.last_sync, new_value=\"13441351169369077\", source=unknown"}
+{"logTime": "1210/043929", "level": "INFO", "message": "Preference changed: name=bookmark.storage_computation_last_update, new_value=\"13441351169370089\", source=unknown"}
+{"logTime": "1210/043929", "level": "INFO", "message": "Preference changed: name=gaia_cookie.periodic_report_time_2, new_value=\"13441351169370457\", source=unknown"}
+{"logTime": "1210/043929", "level": "INFO", "message": "Preference changed: name=commerce_daily_metrics_last_update_time, new_value=\"13441351169644595\", source=unknown"}
+{"logTime": "1210/043939", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}

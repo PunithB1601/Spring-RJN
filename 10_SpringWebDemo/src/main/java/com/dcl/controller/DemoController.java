@@ -10,7 +10,7 @@ public class DemoController {
 
 	@GetMapping("/demo")
 	public String demo(Model model) {
-		model.addAttribute("message","Welcome to the world of TH");
+		model.addAttribute("message","Welcome to the world of JIRa");
 		return "index";
 	}
 }

@@ -111,3 +111,23 @@
 2026-12-09 10:26:45.192: [INFO] BookmarkModelLoaded, ids_reassigned: 0
 2026-12-09 10:26:45.192: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-09 10:26:45.192: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-14 21:44:30.210: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 11:31:46.647: [INFO] CurrentProfilePath: C:\Spring_RJN\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 11:31:46.647: [INFO] Profiles total count: 1
+2026-12-15 11:31:46.647: [INFO] Profile: name=Profile 1 path=C:\Spring_RJN\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-30T10:15:12.312Z
+2026-12-15 11:31:46.647: [INFO] LastUsedProfileDir: C:\Spring_RJN\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 11:31:46.647: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Spring_RJN\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-30T10:15:12.312Z
+2026-12-15 11:31:46.647: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 11:31:46.647: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 11:31:46.647: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 11:31:46.647: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 11:31:54.995: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 11:37:19.545: [INFO] CurrentProfilePath: C:\Spring_RJN\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 11:37:19.545: [INFO] Profiles total count: 1
+2026-12-15 11:37:19.545: [INFO] Profile: name=Profile 1 path=C:\Spring_RJN\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-30T10:15:12.312Z
+2026-12-15 11:37:19.545: [INFO] LastUsedProfileDir: C:\Spring_RJN\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 11:37:19.545: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Spring_RJN\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-30T10:15:12.312Z
+2026-12-15 11:37:19.545: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 11:37:19.545: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 11:37:19.545: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 11:37:19.545: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

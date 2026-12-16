@@ -826,3 +826,9 @@
 {"logTime": "1215/113819", "level": "INFO", "message": "Preference changed: name=password_manager.profile_store_backup_password_cleaning_last_timestamp, new_value=\"13441808299506744\", source=unknown"}
 {"logTime": "1215/113829", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
 {"logTime": "1215/122912", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1216/112558", "level": "INFO", "message": "Preference changed: name=commerce_daily_metrics_last_update_time, new_value=\"13441893958654852\", source=unknown"}
+{"logTime": "1216/112607", "level": "INFO", "message": "Preference changed: name=gaia_cookie.periodic_report_time_2, new_value=\"13441893967969531\", source=unknown"}
+{"logTime": "1216/112608", "level": "INFO", "message": "Preference changed: name=muid.last_sync, new_value=\"13441893968006177\", source=unknown"}
+{"logTime": "1216/112608", "level": "INFO", "message": "Preference changed: name=bookmark.storage_computation_last_update, new_value=\"13441893968006446\", source=unknown"}
+{"logTime": "1216/112608", "level": "INFO", "message": "Preference changed: name=account_tracker_service_last_update, new_value=\"13441893968006502\", source=unknown"}
+{"logTime": "1216/112608", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}

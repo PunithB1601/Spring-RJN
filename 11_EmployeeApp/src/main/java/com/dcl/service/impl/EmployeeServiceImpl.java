@@ -15,11 +15,18 @@ public class EmployeeServiceImpl implements EmployeeService{
 	@Autowired
 	private EmployeeRepository erepo;
 	
+	@Autowired
+	private EmailService eservice;
+	
 	@Override
 	public Employee insertEmployee(Employee e) {
-		return erepo.save(e);
+		e=erepo.save(e);
+		eservice.createAccountMail(e);
+		return e;
 	}
 
+	
+	
 	@Override
 	public Employee updateEmployee(Employee e) {
 		return erepo.save(e);

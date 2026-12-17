@@ -29,12 +29,7 @@
 					<label>Employee Phone:</label>
 					<input type="tel" class="form-control" th:field="*{empPhone}">
 				</div>
-				
-				<div class="mb-3">
-					<label>Employee Salary:</label>
-					<input type="number" class="form-control" th:field="*{empSalary}">
-				</div>
-				
+								
 					<input type="hidden" th:field="*{empId}" value="${employee.empId}">
 				<button class="btn btn-success">Update</button>
 				<a href="@{/get}" class="btn btn-danger">Back</a>	

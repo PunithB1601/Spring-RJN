@@ -53,4 +53,23 @@ public class EmployeeController {
 		return "view";
 	}
 	
+	@GetMapping("/delete/{empId}")
+	public String delete(@PathVariable Integer empId,Model model) {
+		eservice.deleteEmployee(empId);
+		return "redirect: /getAll";
+	}
+	
+	@GetMapping("/get/{empId}")
+	public String get(@PathVariable Integer empId, Model model) {
+		Employee e=eservice.getEmpById(empId);
+		model.addAttribute("employee",e);
+		return "update";
+	}
+	
+	@PostMapping("/update")
+	public String update(@ModelAttribute Employee e) {
+		e=eservice.updateEmployee(e);
+		return "redirect: /getAll";
+	}
+	
 }

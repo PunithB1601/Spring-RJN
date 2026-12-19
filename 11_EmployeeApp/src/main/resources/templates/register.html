@@ -21,18 +21,19 @@
 				<div class="mb-3">
 				
 					<label>Employee Name:</label>
+					<p th:if="${#fields.hasErrors('empName')}" th:errors="*{empName}" class="text-danger"></p>
 					<input type="text" class="form-control" th:field="*{empName}">
 				</div>
 				
 				<div class="mb-3">
 					<label>Employee E-Mail:</label>
-					
+					<p th:if="${#fields.hasErrors('empMailId')}" th:errors="*{empMailId}" class="text-danger"></p>
 					<input type="email" class="form-control" th:field="*{empMailId}">
 				</div>
 				
 				<div class="mb-3">
 					<label>Emp Phone:</label>
-					
+					<p th:if="${#fields.hasErrors('empPhone')}" th:errors="*{empPhone}" class="text-danger"></p>
 					<input type="tel" class="form-control" th:field="*{empPhone}">
 				</div>
 				

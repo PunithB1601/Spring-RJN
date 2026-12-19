@@ -5,6 +5,7 @@ import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
+import org.springframework.validation.BindingResult;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.ModelAttribute;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -14,6 +15,8 @@ import org.springframework.web.bind.annotation.ResponseBody;
 
 import com.dcl.entity.Employee;
 import com.dcl.service.EmployeeService;
+
+import jakarta.validation.Valid;
 
 @Controller
 public class EmployeeController {
@@ -28,7 +31,12 @@ public class EmployeeController {
 	}
 	
 	@PostMapping("/save")
-	public String save(@ModelAttribute Employee e, Model model) {
+	public String save(@Valid @ModelAttribute Employee e,BindingResult result, Model model) {
+		
+		if(result.hasErrors()) {
+			return "register";
+		}
+		
 		e=eservice.insertEmployee(e);
 		model.addAttribute("success", "Emp Data with ID - "+e.getEmpId()+" has been added!");
 		return "register";
